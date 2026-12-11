@@ -132,7 +132,7 @@
         <div class="hero-content">
           <div class="hero-badge" data-aos="fade-down" data-aos-duration="600">
             <i class="bi bi-mortarboard-fill" aria-hidden="true"></i>
-            ADS · 4º Semestre · UniCEUB
+            ADS · UniCEUB
           </div>
 
           <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100" data-aos-duration="700">
@@ -189,8 +189,8 @@
             </div>
             <div class="hstat-sep" aria-hidden="true"></div>
             <div class="hstat">
-              <span class="hstat-num">3º</span>
-              <span class="hstat-label">Semestre ADS</span>
+              <span class="hstat-num">REST</span>
+              <span class="hstat-label">APIs</span>
             </div>
             <div class="hstat-sep" aria-hidden="true"></div>
             <div class="hstat">
@@ -270,18 +270,16 @@ app = FastAPI()
 
           <div class="about-content-col" data-aos="fade-left" data-aos-duration="700">
             <p class="about-lead">
-              Comecei a programar por curiosidade — queria entender como os sites funcionam por
-              dentro. Hoje, com 4 semestres de ADS no UniCEUB, já tenho dois projetos completos
-              em produção: um com <strong>FastAPI + PostgreSQL + JWT</strong> no Railway, e outro
-              com <strong>CI/CD automatizado</strong> via GitHub Actions. Não espero uma vaga para
-              aprender: aprendo para conquistar a vaga.
+              Curso ADS no UniCEUB e desenvolvo aplicações com foco em
+              <strong>back-end, APIs REST e bancos de dados relacionais</strong>.
+              Na Lore Beauty, transformei a rotina de agendamento de um estúdio em um
+              sistema com painel administrativo. No Reelbase, trabalhei em equipe no back-end Django.
             </p>
 
             <p class="about-body">
-              Construo APIs RESTful, integro bancos relacionais via ORM, configuro pipelines de
-              deploy e escrevo testes automatizados com Jest. Trabalho em equipe com metodologia
-              Scrum no Projeto Integrador da faculdade. Busco minha primeira oportunidade de
-              estágio para crescer em ambiente profissional e contribuir com soluções reais.
+              Trabalho com Python, FastAPI, Django e SQL e uso testes automatizados
+              para validar regras de negócio. Busco um estágio em desenvolvimento
+              back-end para aplicar essa experiência e aprender com a equipe.
             </p>
 
             <div class="about-achievements" aria-label="Conquistas técnicas">
@@ -326,7 +324,7 @@ app = FastAPI()
               <div class="learning-pills" role="list" aria-label="Tecnologias em aprendizado">
                 <span class="learning-pill" role="listitem">
                   <span class="pill-dot" aria-hidden="true"></span>
-                  SQL Avançado (Udemy)
+                  Django REST Framework
                 </span>
                 <span class="learning-pill" role="listitem">
                   <span class="pill-dot" aria-hidden="true"></span>
@@ -544,7 +542,7 @@ app = FastAPI()
         <div class="section-header" data-aos="fade-up">
           <span class="section-tag">03 — Projetos</span>
           <h2>O que eu construí</h2>
-          <p>Projetos reais com código em produção e deploy na nuvem</p>
+          <p>Projetos pessoais, acadêmicos e para clientes</p>
         </div>
 
         <!-- Featured Project: Conecta Bairro -->
@@ -701,6 +699,72 @@ app = FastAPI()
         <!-- Other Projects -->
         <div class="projects-grid">
 
+          <article class="project-card" data-aos="fade-up" aria-label="Projeto: Lore Beauty">
+            <div class="project-card-top">
+              <div class="proj-icon"><i class="bi bi-calendar2-check-fill" aria-hidden="true"></i></div>
+            </div>
+            <h3 class="proj-title">Lore Beauty</h3>
+            <p class="proj-type">Projeto para cliente · Agendamento online</p>
+            <p class="proj-desc">Desenvolvi um sistema de agendamento e um painel para a responsável pelo estúdio atualizar serviços, preços e fotos sem depender de um novo deploy.</p>
+            <ul class="proj-achievements" aria-label="Diferenciais do projeto">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Só atendimentos concluídos entram no histórico de clientes.</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> API REST com acesso restrito ao painel administrativo.</li>
+            </ul>
+            <div class="proj-stack" aria-label="Tecnologias">
+              <span>Python</span>
+              <span>FastAPI</span>
+              <span>PostgreSQL</span>
+              <span>SQLModel</span>
+              <span>Railway</span>
+            </div>
+            <div class="featured-actions mt-3">
+              <a href="https://github.com/LuisEdu17y/lore-beauty" target="_blank" rel="noopener noreferrer" class="btn-demo">Ver código da Lore Beauty</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" aria-label="Projeto: Reelbase">
+            <div class="project-card-top">
+              <div class="proj-icon"><i class="bi bi-film" aria-hidden="true"></i></div>
+            </div>
+            <h3 class="proj-title">Reelbase</h3>
+            <p class="proj-type">Projeto acadêmico em equipe · Catálogo e listas de filmes</p>
+            <p class="proj-desc">Contribuí para os fluxos de autenticação e busca no catálogo e alinhei o relatório em Django à exportação CSV.</p>
+            <ul class="proj-achievements" aria-label="Diferenciais do projeto">
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Minha contribuição está no PR #27, integrado à branch principal.</li>
+              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> O PR registra 27 testes passando em SQLite.</li>
+            </ul>
+            <div class="proj-stack" aria-label="Tecnologias">
+              <span>Python</span>
+              <span>Django</span>
+              <span>Django REST Framework</span>
+              <span>SQLite</span>
+            </div>
+            <div class="featured-actions mt-3">
+              <a href="https://github.com/VitorCso/Projeto_Reelbase/pull/27" target="_blank" rel="noopener noreferrer" class="btn-demo">Ver minha contribuição</a>
+              <a href="https://github.com/VitorCso/Projeto_Reelbase" target="_blank" rel="noopener noreferrer" class="btn-demo">Ver projeto completo</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-aos="fade-up" aria-label="Projeto: PetCare">
+            <div class="project-card-top">
+              <div class="proj-icon academic" aria-hidden="true">
+                <i class="bi bi-calendar2-check"></i>
+              </div>
+            </div>
+            <h3 class="proj-title">PetCare (AuMeow)</h3>
+            <p class="proj-type">Projeto acadêmico em equipe · Agendamento para pet shops</p>
+            <p class="proj-desc">
+              Implementei regras de disponibilidade por unidade e usei transações em SQLite
+              para evitar que reservas simultâneas ultrapassassem a capacidade. Validei
+              os cenários de concorrência com testes automatizados em pytest.
+            </p>
+            <div class="proj-stack" aria-label="Tecnologias">
+              <span>Python</span>
+              <span>SQLite</span>
+              <span>pytest</span>
+            </div>
+          </article>
+
           <article class="project-card" data-aos="fade-up" data-aos-delay="100" aria-label="Projeto: Controle de Caixa Pro">
             <div class="project-card-top">
               <div class="proj-icon">
@@ -738,39 +802,6 @@ app = FastAPI()
             </div>
           </article>
 
-          <article class="project-card" data-aos="fade-up" data-aos-delay="200" aria-label="Projeto: Projeto Integrador I">
-            <div class="project-card-top">
-              <div class="proj-icon academic" aria-hidden="true">
-                <i class="bi bi-database-fill-gear"></i>
-              </div>
-              <div class="proj-links">
-                <a href="https://github.com/LuisEdu17y" target="_blank" rel="noopener noreferrer" aria-label="Ver Projeto Integrador no GitHub">
-                  <i class="bi bi-github" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-
-            <h3 class="proj-title">Projeto Integrador I</h3>
-            <p class="proj-type">Projeto Acadêmico em Equipe · UniCEUB</p>
-            <p class="proj-desc">
-              Projeto em equipe com metodologia ágil (Scrum). Atuo como
-              <strong>Analista de Dados / DBA</strong>, responsável pela modelagem
-              e estruturação do banco de dados com versionamento colaborativo no GitHub.
-            </p>
-
-            <ul class="proj-achievements" aria-label="Atividades no projeto">
-              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Modelagem do banco de dados</li>
-              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Metodologia Scrum / Ágil</li>
-              <li><i class="bi bi-check-circle-fill" aria-hidden="true"></i> Colaboração no GitHub</li>
-            </ul>
-
-            <div class="proj-stack" aria-label="Tecnologias">
-              <span>SQL</span>
-              <span>PostgreSQL</span>
-              <span>Scrum</span>
-              <span>GitHub</span>
-            </div>
-          </article>
 
         </div>
 
@@ -830,7 +861,7 @@ app = FastAPI()
                 <time class="tl-period" datetime="2025">2025 — 2027 · <span class="badge-ongoing">Em andamento</span></time>
                 <h4 class="tl-role">Análise e Desenvolvimento de Sistemas</h4>
                 <p class="tl-company">UniCEUB — Centro Universitário de Brasília</p>
-                <p class="tl-desc">3º semestre · Desenvolvimento web, banco de dados, engenharia de software e metodologias ágeis.</p>
+                <p class="tl-desc">Desenvolvimento web, banco de dados, engenharia de software e metodologias ágeis.</p>
               </div>
             </div>
 
@@ -855,13 +886,41 @@ app = FastAPI()
 
           <div class="certs-grid">
 
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="50">
+              <div class="cert-icon cert-office" aria-hidden="true">
+                <i class="bi bi-mortarboard-fill"></i>
+              </div>
+              <div class="cert-info">
+                <h4>Assistente de Projetos Ágeis de Sistemas</h4>
+                <p>UniCEUB · Qualificação profissional intermediária em ADS · 300 horas</p>
+                <span class="cert-status done">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  Concluído · Jul/2026
+                </span>
+              </div>
+            </div>
+
+            <div class="cert-card" data-aos="fade-up" data-aos-delay="150">
+              <div class="cert-icon cert-sql" aria-hidden="true">
+                <i class="bi bi-database-fill"></i>
+              </div>
+              <div class="cert-info">
+                <h4>The Complete SQL Bootcamp: Go from Zero to Hero</h4>
+                <p>Udemy · 30 horas</p>
+                <span class="cert-status done">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  Concluído · Nov/2026
+                </span>
+              </div>
+            </div>
+
             <div class="cert-card" data-aos="fade-up" data-aos-delay="100">
               <div class="cert-icon cert-cisco" aria-hidden="true">
                 <i class="bi bi-wifi"></i>
               </div>
               <div class="cert-info">
                 <h4>Cisco Networking Basics</h4>
-                <p>Cisco Networking Academy</p>
+                <p>Cisco Networking Academy · 22 horas</p>
                 <span class="cert-status done">
                   <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
                   Concluído · Nov/2025
@@ -883,19 +942,6 @@ app = FastAPI()
               </div>
             </div>
 
-            <div class="cert-card" data-aos="fade-up" data-aos-delay="300">
-              <div class="cert-icon cert-sql" aria-hidden="true">
-                <i class="bi bi-database-fill"></i>
-              </div>
-              <div class="cert-info">
-                <h4>SQL Bootcamp: Zero to Hero</h4>
-                <p>Udemy</p>
-                <span class="cert-status progress">
-                  <i class="bi bi-hourglass-split" aria-hidden="true"></i>
-                  Em andamento
-                </span>
-              </div>
-            </div>
 
           </div>
         </div>
@@ -924,20 +970,11 @@ app = FastAPI()
             </div>
 
             <div class="evo-item" role="listitem">
-              <time class="evo-year" datetime="2024">2024</time>
-              <div class="evo-dot" aria-hidden="true"></div>
-              <div class="evo-desc">
-                <strong>Python &amp; SQL</strong>
-                <small>Back-end básico</small>
-              </div>
-            </div>
-
-            <div class="evo-item" role="listitem">
               <time class="evo-year" datetime="2025">2025</time>
               <div class="evo-dot active" aria-hidden="true"></div>
               <div class="evo-desc">
-                <strong>FastAPI &amp; Deploy</strong>
-                <small>Apps em produção</small>
+                <strong>Primeiro contato com Python</strong>
+                <small>Início da graduação em ADS</small>
               </div>
             </div>
 
@@ -945,8 +982,8 @@ app = FastAPI()
               <time class="evo-year" datetime="2026">2026</time>
               <div class="evo-dot future" aria-hidden="true"></div>
               <div class="evo-desc">
-                <strong>Estágio em TI</strong>
-                <small>Meta atual ✦</small>
+                <strong>Back-end na prática</strong>
+                <small>Python na faculdade e projeto para cliente</small>
               </div>
             </div>
 
